@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.main {
+  width: 100%;
+  display: flex;
+  padding: 20px 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background-color: hsl(210, 24%, 79%);
+}
+.main-box {
+  display: flex;
+  /* background-color: red; */
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.main > h1 {
+  font-weight: 200;
+  text-align: center;
+}
+.main > h2 {
+  font-weight: 400;
+  text-align: center;
+}
+.main > p {
+  font-weight: 200;
+  text-align: center;
+}
+.card > h3 {
+  font-weight: 600;
+}
+.card > p {
+  font-weight: 200;
+  font-size: 15px;
+}
+.box-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.card {
+  background-color: hsl(0, 0%, 100%);
+  width: 300px;
+  height: 190px;
+  border-radius: 10px;
+  padding: 20px;
+}
+.card img {
+  float: right;
+  width: 40px;
+  margin-top: 40px;
+}
+.blue {
+  border-top: 4px solid hsl(212, 86%, 64%);
+}
+.orange {
+  border-top: 4px solid hsl(34, 97%, 64%);
+}
+.red {
+  border-top: 4px solid hsl(0, 78%, 62%);
+}
+.cyan {
+  border-top: 4px solid hsl(180, 62%, 55%);
+}
+/* 
+@media screen and (max-width: 375px) {
+  .main {
+    text-align: center;
+  }
+} */
